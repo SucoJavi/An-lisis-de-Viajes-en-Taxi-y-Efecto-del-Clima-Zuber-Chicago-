@@ -1,0 +1,2 @@
+# An-lisis-de-Viajes-en-Taxi-y-Efecto-del-Clima-Zuber-Chicago-
+Análisis de datos históricos de viajes en taxi en la ciudad de Chicago para identificar patrones de comportamiento de los pasajeros y evaluar el impacto de factores externos, como el clima, en la duración de los viajes. El estudio se realiza como apoyo analítico para **Zuber**, una nueva empresa de viajes compartidos que busca ingresar al mercado.
